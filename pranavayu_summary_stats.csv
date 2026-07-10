@@ -1,0 +1,12 @@
+metric,value
+Avg CO2 before (ppm),660.3
+Avg CO2 after (ppm),611.3
+CO2 reduction (%),7.4
+Avg PM2.5 before (ug/m3),74.1
+Avg PM2.5 after (ug/m3),58.8
+PM2.5 reduction (%),20.7
+Peak-hour CO2 before (ppm),984.1
+Peak-hour CO2 after (ppm),904.7
+Total CO2 fixed in 7 days (kg),1.18
+Total O2 released in 7 days (kg),0.86
+Avg daily footfall,10023.0
